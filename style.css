@@ -1,0 +1,861 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #eae9e5;
+    color: #38342f;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.page {
+    width: 92%;
+    max-width: 1100px;
+    margin: 20px auto;
+    background: #fff;
+    overflow: hidden;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+header {
+    background: #fff;
+    padding: 25px 5%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand b {
+    background: #d87936;
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.brand span {
+    font-family: Georgia, serif;
+    font-size: 11px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.navbar nav a,
+.account a {
+    font-size: 10px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.account a:hover {
+    color: #c16b32;
+}
+
+.account {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.pill {
+    border: 1px solid #c9b9a7;
+    border-radius: 20px;
+    padding: 8px 13px;
+}
+
+
+
+header h1 {
+    margin-top: 35px;
+    font-size: 36px;
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header h1 em {
+    color: #a66c43;
+    font-style: normal;
+}
+
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f3f0e9;
+    min-height: 300px;
+}
+
+.hero-copy {
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-copy p {
+    color: #77716a;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.hero-copy .label {
+    color: #a85a27;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-copy h2 {
+    font-size: 22px;
+    text-transform: uppercase;
+    margin: 15px 0 8px;
+}
+
+.hero-copy small {
+    color: #a75b2b;
+    margin-bottom: 12px;
+}
+
+.dots {
+    color: #c87939;
+    letter-spacing: 3px;
+}
+
+.hero > img {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+}
+
+
+
+.button {
+    display: inline-block;
+    background: #a9501e;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 10px;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #71350f;
+}
+
+
+.stats-bar {
+    display: grid;
+    grid-template-columns: 1fr 1.7fr;
+    align-items: stretch;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 10px;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.stats dt {
+    font-size: 9px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.stats dd {
+    color: #a9501e;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.stats-bar blockquote {
+    background: #f9a14b;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.quote-mark {
+    font-size: 35px;
+    color: #a9501e;
+}
+
+.stats-bar cite {
+    display: block;
+    font-size: 10px;
+    margin-top: 10px;
+    font-style: normal;
+}
+
+.arrows {
+    margin-left: auto;
+    white-space: nowrap;
+    color: #8d481e;
+}
+
+
+.collections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.citrus {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    background: #f0eeea;
+}
+
+.rituals {
+    padding: 25px;
+    text-align: center;
+    background: #fff;
+}
+
+.rituals h2,
+.fresh h2 {
+    font-size: 19px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.rituals p {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.8;
+}
+
+.items {
+    margin: 15px 0;
+}
+
+.items img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+}
+
+.fresh {
+    background: #f9a14b;
+    padding: 25px;
+    text-align: center;
+}
+
+.fresh img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.fresh .arrows {
+    display: block;
+    margin-top: 15px;
+}
+
+
+.features {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 12px;
+    padding: 30px 5%;
+    align-items: center;
+}
+
+.features h2 {
+    font-size: 20px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.features h2 em {
+    color: #a9501e;
+}
+
+.features p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #777;
+    margin: 10px 0;
+}
+
+.features i {
+    font-size: 10px;
+    color: #a9501e;
+}
+
+.features article {
+    border: 1px solid #e5ded5;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.features h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.features strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #a9501e;
+}
+
+.features article small {
+    display: block;
+    font-size: 9px;
+    color: #777;
+    margin-top: 8px;
+}
+
+
+.shop {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr;
+    gap: 15px;
+    padding: 30px 5%;
+    background: #eef1f1;
+    align-items: center;
+}
+
+.shop figure {
+    position: relative;
+    background: white;
+    padding: 8px;
+}
+
+.shop figure img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.shop figcaption {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 1;
+    background: white;
+    padding: 6px 10px;
+    font-size: 10px;
+}
+
+
+.product {
+    background: white;
+    padding: 20px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.product-label {
+    display: flex;
+    justify-content: space-between;
+    color: #a9501e;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.product h2 {
+    font-size: 22px;
+    text-transform: uppercase;
+    margin: 15px 0;
+}
+
+.product img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+
+.product p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #777;
+    margin: 12px 0;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.actions .button {
+    margin-top: 5px;
+}
+
+.button.pale {
+    background: #eee9df;
+    color: #795037;
+}
+
+.button.pale:hover {
+    background: #dfd4c5;
+}
+
+
+.swatches {
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.swatches i {
+    width: 12px;
+    height: 12px;
+    display: block;
+    background: #e8dfd0;
+}
+
+.swatches i:nth-child(2) {
+    background: #edb58e;
+}
+
+.swatches i:nth-child(3) {
+    background: #aaa9a5;
+}
+
+.swatches i:nth-child(4) {
+    background: #f5f1e8;
+    border: 1px solid #ddd;
+}
+
+.swatches i:nth-child(5) {
+    background: #e49a59;
+}
+
+
+.journal {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+}
+
+.journal article {
+    padding: 25px;
+}
+
+.journal h2 {
+    font-size: 19px;
+    line-height: 1.5;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.journal p,
+.journal li {
+    font-size: 11px;
+    color: #6f6b66;
+    line-height: 1.9;
+}
+
+.journal .editorial {
+    background: #f9a14b;
+}
+
+.editorial a {
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 8px;
+    font-size: 10px;
+    text-decoration: underline;
+}
+
+.journal article small {
+    color: #a9501e;
+    font-size: 10px;
+}
+
+.journal article em {
+    color: #a9501e;
+}
+
+.journal h3 {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.journal ul {
+    padding-left: 15px;
+}
+
+.look {
+    background: #eef1f1;
+}
+
+.look a {
+    display: block;
+}
+
+.look a span {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.look img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+
+.visit {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 35px 5%;
+}
+
+.visit h2 {
+    font-size: 22px;
+    text-transform: uppercase;
+    margin: 12px 0;
+}
+
+.visit small {
+    font-size: 10px;
+    color: #a9501e;
+}
+
+.visit p {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.9;
+    margin: 12px 0;
+}
+
+.newsletter {
+    background: #eef1f1;
+    padding: 25px;
+}
+
+.newsletter .label {
+    font-size: 10px;
+    color: #a9501e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.newsletter form {
+    margin-top: 15px;
+}
+
+.newsletter form label {
+    display: block;
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+.newsletter form div {
+    display: flex;
+}
+
+.newsletter input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 11px;
+}
+
+.newsletter input:focus {
+    border-color: #a9501e;
+}
+
+.newsletter form .button {
+    margin: 0;
+}
+
+
+footer {
+    padding: 25px 5%;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+footer span,
+footer nav a {
+    font-size: 10px;
+    color: #777;
+}
+
+footer nav {
+    display: flex;
+    gap: 20px;
+}
+
+footer nav a:hover {
+    color: #a9501e;
+}
+
+
+.note {
+    display: none;
+    margin: 20px auto;
+    padding: 25px;
+    width: 90%;
+    background: #f3f0e9;
+    border: 1px solid #e5ded5;
+}
+
+.note:target {
+    display: block;
+}
+
+.note h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.note p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.note a {
+    color: #a9501e;
+    text-decoration: underline;
+    font-size: 11px;
+}
+
+
+@media (max-width: 900px) {
+
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    .topbar nav {
+        gap: 10px;
+    }
+
+    .topbar nav a {
+        font-size: 9px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .features {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .shop {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .product {
+        grid-column: span 2;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .page {
+        width: 96%;
+        margin: 8px auto;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    .topbar {
+        gap: 12px;
+    }
+
+    .topbar nav {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        order: 3;
+    }
+
+    .topbar nav a {
+        font-size: 9px;
+    }
+
+    .account {
+        gap: 7px;
+    }
+
+    header h1 {
+        font-size: 23px;
+        margin-top: 25px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-copy {
+        padding: 25px;
+    }
+
+    .hero > img {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    .stats-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-bar blockquote {
+        padding: 20px;
+    }
+
+    .collections {
+        grid-template-columns: 1fr;
+    }
+
+    .citrus {
+        height: 220px;
+    }
+
+    .features {
+        grid-template-columns: 1fr 1fr;
+        padding: 25px;
+    }
+
+    .features > div {
+        grid-column: span 2;
+    }
+
+    .shop {
+        grid-template-columns: 1fr 1fr;
+        padding: 20px;
+    }
+
+    .shop figure img {
+        height: 160px;
+    }
+
+    .product {
+        grid-column: span 2;
+    }
+
+    .journal {
+        grid-template-columns: 1fr;
+    }
+
+    .visit {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    header h1 {
+        font-size: 19px;
+    }
+
+    .topbar nav {
+        gap: 8px;
+    }
+
+    .topbar nav a {
+        font-size: 8px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .features > div {
+        grid-column: auto;
+    }
+
+    .shop {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        grid-column: auto;
+    }
+
+    .product-label {
+        font-size: 9px;
+    }
+
+    .stats {
+        padding: 15px 5px;
+    }
+
+}
